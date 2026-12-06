@@ -1,6 +1,6 @@
 # 🔍 Exploratory Data Analysis w/ SQL: Malaysia Data Engineer Job Market
 
-![EDA Project Overview](./images/1_1_Project1_EDA.jpg)
+![EDA Project Overview](1_EDA/images/1_1_Project1_EDA.jpg)
 
 A SQL project analyzing the **Data Engineer job market in Malaysia** (`job_country = 'Malaysia'`) using real-world job posting data. It demonstrates my ability to **write production-quality analytical SQL, design efficient multi-table queries, and turn business questions into data-driven insights**.
 
@@ -15,9 +15,9 @@ A SQL project analyzing the **Data Engineer job market in Malaysia** (`job_count
 
 If you only have a minute, review these:
 
-1. [`01_top_demanded_skills.sql`](./01_top_demand_skills.sql) – demand analysis with multi-table joins (Malaysia)
-2. [`02_top_paying_skills.sql`](./02_top_paying_skills.sql) – median salary analysis with sample-size filtering (Malaysia)
-3. [`03_optimal_skills.sql`](./03_optimal_skills.sql) – combined demand and salary optimization query (Malaysia)
+1. [`01_top_demanded_skills.sql`](1_EDA/01_top_demand_skills.sql) – demand analysis with multi-table joins (Malaysia)
+2. [`02_top_paying_skills.sql`](1_EDA/02_top_paying_skills.sql) – median salary analysis with sample-size filtering (Malaysia)
+3. [`03_optimal_skills.sql`](1_EDA/03_optimal_skills.sql) – combined demand and salary optimization query (Malaysia)
 
 ---
 
@@ -31,7 +31,7 @@ Job market analysts and aspiring data engineers in Malaysia need to answer quest
 
 This project analyzes a **data warehouse** built using a **Star Schema** design. The warehouse structure consists of:
 
-![Data Warehouse Schema](./images/1_2_Data_Warehouse.jpg)
+![Data Warehouse Schema](1_EDA/images/1_2_Data_Warehouse.jpg)
 
 - **Fact Table:** `job_postings_fact` – Central table containing job posting details (`job_id`, `company_id`, `job_title_short`, `job_location`, `job_work_from_home`, `job_country`, `salary_year_avg`, etc.)
 - **Dimension Tables:**
@@ -72,9 +72,9 @@ By querying across these interconnected tables, I extracted insights about skill
 
 ### Query Structure
 
-1. **[Top Demanded Skills](./01_top_demand_skills.sql)** – Identifies the 10 most in-demand skills for Data Engineer positions in Malaysia
-2. **[Top Paying Skills](./02_top_paying_skills.sql)** – Analyzes up to 25 highest-paying skills with median annual salary and demand metrics
-3. **[Optimal Skills](./03_optimal_skills.sql)** – Uses a CTE and natural log transformation (`LN()`) combined with median salary to rank the most valuable skills to learn
+1. **[Top Demanded Skills](1_EDA/01_top_demand_skills.sql)** – Identifies the 10 most in-demand skills for Data Engineer positions in Malaysia
+2. **[Top Paying Skills](1_EDA/02_top_paying_skills.sql)** – Analyzes up to 25 highest-paying skills with median annual salary and demand metrics
+3. **[Optimal Skills](1_EDA/03_optimal_skills.sql)** – Uses a CTE and natural log transformation (`LN()`) combined with median salary to rank the most valuable skills to learn
 
 ### Key Insights (Malaysia Market)
 
